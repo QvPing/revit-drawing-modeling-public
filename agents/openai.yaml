@@ -1,0 +1,6 @@
+interface:
+  display_name: "Revit 图纸建模"
+  short_description: "从工程图纸建立并核验 Revit 模型，支持增量续作和中文复核说明"
+  default_prompt: "使用 $revit-drawing-modeling 根据我提供的图纸在 Revit 中建模，保留已完成构件，并输出中文建模说明和待复核清单。"
+policy:
+  allow_implicit_invocation: true
